@@ -1,0 +1,180 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Materias, horarios y precios del apoyo escolar en la Unidad Educativa Elva Antelo Jordán, zona Los Lotes, Santa Cruz de la Sierra.">
+  <meta name="keywords" content="servicios, horarios, precios, apoyo escolar, matemáticas, lenguaje, ciencias, Los Lotes">
+  <meta name="author" content="Mario Tinta Rocha">
+  <title>Servicios | Unidad Educativa Elva Antelo Jordán</title>
+  <link rel="icon" type="image/png" href="colegio.png">
+
+  <!-- Bootstrap 5 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+  <!-- CSS propio -->
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+
+  <!-- ENCABEZADO -->
+  <header>
+    <div class="top-bar py-2">
+      <div class="container d-flex flex-column flex-md-row justify-content-between align-items-center small">
+        <span>Av. Nuevo Palmar del Oratorio · Zona Los Lotes / Distrito 12</span>
+        <span>Contacto: (+591) 70000000 · Santa Cruz de la Sierra - Bolivia</span>
+      </div>
+    </div>
+
+    <nav class="navbar navbar-expand-lg navbar-light bg-white shadow-sm sticky-top" aria-label="Navegación principal">
+      <div class="container">
+        <a class="navbar-brand d-lg-none fw-bold" href="index.html">U.E. Elva Antelo Jordán</a>
+
+        <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#menuPrincipal" aria-controls="menuPrincipal" aria-expanded="false" aria-label="Abrir menú">
+          <span class="navbar-toggler-icon"></span>
+        </button>
+
+        <div class="collapse navbar-collapse justify-content-between align-items-center" id="menuPrincipal">
+          <ul class="navbar-nav align-items-lg-center">
+            <li class="nav-item"><a class="nav-link" href="index.html">Inicio</a></li>
+            <li class="nav-item"><a class="nav-link" href="nosotros.html">Nosotros</a></li>
+            <li class="nav-item"><a class="nav-link active fw-bold" aria-current="page" href="servicios.html">Servicios</a></li>
+          </ul>
+
+          <a class="navbar-brand escudo-central d-none d-lg-block mx-3" href="index.html">
+            <img src="imagenes/colegio.png" alt="Escudo Unidad Educativa Elva Antelo Jordán" width="92" height="92">
+          </a>
+
+          <div class="d-flex flex-wrap gap-2 align-items-center mt-2 mt-lg-0">
+            <a href="servicios.html" class="btn btn-inst-amarillo btn-sm">Horarios</a>
+            <a href="nosotros.html" class="btn btn-inst-verde btn-sm">Docentes</a>
+            <a href="contacto.html" class="btn btn-inst-rojo btn-sm">Contacto</a>
+          </div>
+        </div>
+      </div>
+    </nav>
+  </header>
+
+  <!-- CONTENIDO PRINCIPAL -->
+  <main class="py-5">
+    <div class="container">
+      <section class="mb-5">
+        <h1 class="titulo-seccion fw-bold">Servicios, Horarios y Precios</h1>
+        <p class="lead text-muted">
+          Información clara y accesible para las familias de la zona Los Lotes (Distrito 12). Ajusta estos valores y horarios según lo que definas para tu propuesta.
+        </p>
+
+        <div class="row g-4 mt-2">
+          <article class="col-md-4">
+            <div class="card card-institucional h-100 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Matemáticas y Física</h2>
+                <p class="card-text">Refuerzo en operaciones básicas, fracciones, álgebra, geometría y resolución de ejercicios para exámenes.</p>
+                <p class="small mb-1"><strong>Horario:</strong> Lun, Mié y Vie (15:00 – 16:30)</p>
+                <p class="fw-bold mb-3">Precio referencial: Bs. 180 / mes</p>
+                <a href="contacto.html" class="btn btn-inst-verde btn-sm mt-auto">Consultar cupo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-md-4">
+            <div class="card card-institucional borde-amarillo h-100 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Lenguaje y Lectura</h2>
+                <p class="card-text">Comprensión lectora, ortografía, redacción de textos y apoyo en presentaciones orales para primaria y secundaria.</p>
+                <p class="small mb-1"><strong>Horario:</strong> Mar y Jue (15:00 – 16:30)</p>
+                <p class="fw-bold mb-3">Precio referencial: Bs. 150 / mes</p>
+                <a href="contacto.html" class="btn btn-inst-amarillo btn-sm mt-auto">Consultar cupo</a>
+              </div>
+            </div>
+          </article>
+
+          <article class="col-md-4">
+            <div class="card card-institucional borde-rojo h-100 shadow-sm">
+              <div class="card-body d-flex flex-column">
+                <h2 class="h5 card-title fw-bold">Ciencias y Apoyo de Tareas</h2>
+                <p class="card-text">Ciencias naturales, estudios sociales y guía diaria para completar tareas escolares y repasar lecciones.</p>
+                <p class="small mb-1"><strong>Horario:</strong> Lun a Vie (16:30 – 18:00)</p>
+                <p class="fw-bold mb-3">Precio referencial: Bs. 160 / mes</p>
+                <a href="contacto.html" class="btn btn-inst-rojo btn-sm mt-auto">Consultar cupo</a>
+              </div>
+            </div>
+          </article>
+        </div>
+      </section>
+
+      <!-- Tabla de horarios y tarifas + Aside -->
+      <div class="row g-4 align-items-start">
+        <section class="col-lg-8">
+          <h2 class="titulo-seccion fw-bold mb-3">Cuadro de Horarios y Tarifas</h2>
+          <div class="table-responsive shadow-sm rounded">
+            <table class="table table-bordered table-hover align-middle mb-0">
+              <thead class="table-light">
+                <tr>
+                  <th scope="col">Programa / Materia</th>
+                  <th scope="col">Nivel</th>
+                  <th scope="col">Días y Horario</th>
+                  <th scope="col">Tarifa</th>
+                </tr>
+              </thead>
+              <tbody>
+                <tr>
+                  <td>Matemáticas y Física</td>
+                  <td>Primaria / Secundaria</td>
+                  <td>Lun, Mié, Vie · 15:00 – 16:30</td>
+                  <td>Bs. 180 / mes</td>
+                </tr>
+                <tr>
+                  <td>Lenguaje y Lectura</td>
+                  <td>Primaria / Secundaria</td>
+                  <td>Mar, Jue · 15:00 – 16:30</td>
+                  <td>Bs. 150 / mes</td>
+                </tr>
+                <tr>
+                  <td>Ciencias y Tareas</td>
+                  <td>Primaria</td>
+                  <td>Lun a Vie · 16:30 – 18:00</td>
+                  <td>Bs. 160 / mes</td>
+                </tr>
+                <tr>
+                  <td>Paquete Integral</td>
+                  <td>Primaria / Secundaria</td>
+                  <td>Lun a Vie · Turno tarde</td>
+                  <td>Bs. 260 / mes</td>
+                </tr>
+              </tbody>
+            </table>
+          </div>
+        </section>
+
+        <aside class="col-lg-4">
+          <div class="p-4 border rounded bg-light caja-aside">
+            <h2 class="h5 mb-3">Transparencia y Flexibilidad</h2>
+            <p class="small mb-2">Publicar horarios y precios claros ayuda a las familias a planificar sus gastos y elegir sin sorpresas.</p>
+            <ul class="small ps-3 mb-3">
+              <li>Sin cobros ocultos por material base</li>
+              <li>Grupos reducidos por nivel</li>
+              <li>Posibilidad de consulta directa en línea</li>
+            </ul>
+            <a href="contacto.html" class="btn btn-inst-verde w-100">Ir a Contacto</a>
+          </div>
+        </aside>
+      </div>
+    </div>
+  </main>
+
+  <!-- Botón flotante de WhatsApp -->
+  <a href="https://wa.me/59170000000" class="btn-whatsapp" target="_blank" rel="noopener" aria-label="Contactar por WhatsApp">
+    WhatsApp
+  </a>
+
+  <!-- PIE DE PÁGINA -->
+  <footer class="pie-institucional text-white py-4 mt-5">
+    <div class="container text-center">
+      <p class="mb-1">© 2026 Unidad Educativa Elva Antelo Jordán · Zona Los Lotes, Distrito 12 - Santa Cruz de la Sierra</p>
+      <small>Portal de Apoyo Escolar · Proyecto Socioformativo Diseño Web I</small>
+    </div>
+  </footer>
+
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
