@@ -1,0 +1,201 @@
+/* 1. VARIABLES CSS (:root)
+Guardamos los colores institucionales (amarillo, rojo y verde) en un solo lugar.
+Si mañana quieres cambiar un tono, lo cambias aquí y se actualiza en toda la web. */
+:root {
+--color-verde: #1b8a3d;
+--color-verde-oscuro: #13682d;
+--color-amarillo: #f4c414;
+--color-amarillo-oscuro: #d9ac08;
+--color-rojo: #d62828;
+--color-rojo-oscuro: #ad1d1d;
+--color-texto: #222222;
+--color-fondo-suave: #f8f9fa;
+}
+
+/* 2. MODELO DE CAJA (box-sizing)
+   Hace que el padding y el borde no agranden el ancho total de las cajas. */
+* {
+box-sizing: border-box;
+}
+
+body {
+color: var(--color-texto);
+font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+}
+
+/* 3. BARRA SUPERIOR (Top Bar) */
+.top-bar {
+background-color: var(--color-verde);
+color: #ffffff;
+border-bottom: 10px solid var(--color-amarillo);
+}
+
+/* 4. ESCUDO CENTRADO (Posicionamiento y sombra)
+   Sobresale ligeramente hacia abajo como en tu página de referencia. */
+.escudo-central {
+background-color: #ffffff;
+padding: 6px 12px 10px 12px;
+border-radius: 0 0 18px 18px;
+box-shadow: 0 4px 10px rgba(0, 0, 0, 0.12);
+margin-bottom: -18px;
+position: relative;
+z-index: 10;
+transition: transform 0.3s ease;
+}
+
+/* Pseudo-clase :hover -> reacciona cuando pasas el cursor encima */
+.escudo-central:hover {
+transform: scale(1.05);
+}
+
+/* 5. BOTONES PERSONALIZADOS (Sobrescribiendo estilos del framework) */
+.btn-inst-amarillo {
+background-color: var(--color-amarillo);
+color: #1a1a1a;
+font-weight: 600;
+border: none;
+}
+.btn-inst-amarillo:hover {
+background-color: var(--color-amarillo-oscuro);
+color: #1a1a1a;
+}
+
+.btn-inst-verde {
+background-color: var(--color-verde);
+color: #ffffff;
+font-weight: 600;
+border: none;
+}
+.btn-inst-verde:hover {
+background-color: var(--color-verde-oscuro);
+color: #ffffff;
+}
+
+.btn-inst-rojo {
+background-color: var(--color-rojo);
+color: #ffffff;
+font-weight: 600;
+border: none;
+}
+.btn-inst-rojo:hover {
+background-color: var(--color-rojo-oscuro);
+color: #ffffff;
+}
+
+/* 6. FRANJA DE PILARES (Amarillo, Rojo y Verde) */
+.pilar-verde {
+background-color: var(--color-verde);
+}
+
+.pilar-amarillo {
+background-color: var(--color-amarillo);
+  color: #1a1a1a; /* Contraste alto para accesibilidad */
+}
+
+.pilar-rojo {
+background-color: var(--color-rojo);
+}
+
+.pilar-item {
+transition: transform 0.25s ease, filter 0.25s ease;
+}
+
+.pilar-item:hover {
+filter: brightness(1.06);
+transform: translateY(-3px);
+}
+
+/* 7. PSEUDO-ELEMENTO (::after) y PSEUDO-CLASES (:hover, :nth-child)
+   Requisito obligatorio de la rúbrica de CSS3 */
+.titulo-seccion {
+position: relative;
+padding-bottom: 10px;
+}
+
+.titulo-seccion::after {
+content: "";
+display: block;
+width: 70px;
+height: 4px;
+margin-top: 8px;
+background: linear-gradient(90deg, var(--color-rojo), var(--color-amarillo), var(--color-verde));
+border-radius: 2px;
+}
+
+.titulo-seccion.text-center::after {
+margin-left: auto;
+margin-right: auto;
+}
+
+.card-institucional {
+border-top: 4px solid var(--color-verde);
+transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-institucional:hover {
+transform: translateY(-4px);
+box-shadow: 0 8px 18px rgba(0, 0, 0, 0.12) !important;
+}
+
+.caja-aside ul li:nth-child(odd) {
+font-weight: 600;
+}
+
+/* 8. BOTÓN FLOTANTE DE WHATSAPP */
+.btn-whatsapp {
+position: fixed;
+bottom: 20px;
+right: 20px;
+background-color: #25d366;
+color: #ffffff;
+padding: 12px 18px;
+border-radius: 50px;
+font-weight: 700;
+text-decoration: none;
+box-shadow: 0 4px 12px rgba(0, 0, 0, 0.25);
+z-index: 1000;
+transition: transform 0.2s ease;
+}
+
+.btn-whatsapp:hover {
+background-color: #1ebe5d;
+color: #ffffff;
+transform: scale(1.06);
+}
+
+/* 9. PIE DE PÁGINA */
+.pie-institucional {
+background-color: #1c241e;
+border-top: 4px solid var(--color-rojo);
+}
+
+/* 10. MEDIA QUERIES (Diseño Responsive para móvil y tablet) */
+@media (max-width: 768px) {
+.top-bar {
+text-align: center;
+font-size: 0.8rem;
+}
+
+.hero-video h1 {
+font-size: 1.4rem;
+}
+}
+/* Variantes de borde superior para tarjetas institucionales */
+.card-institucional.borde-amarillo {
+border-top-color: var(--color-amarillo);
+}
+
+.card-institucional.borde-rojo {
+border-top-color: var(--color-rojo);
+}
+
+/* Ajuste uniforme para fotos de docentes */
+.card-img-top {
+height: 220px;
+  object-fit: cover; /* Recorta la imagen proporcionalmente sin estirarla */
+}
+/* Resaltado de campos al recibir foco (:focus) para accesibilidad */
+.formulario-contacto .form-control:focus {
+border-color: var(--color-verde);
+box-shadow: 0 0 0 0.2rem rgba(27, 138, 61, 0.2);
+}
